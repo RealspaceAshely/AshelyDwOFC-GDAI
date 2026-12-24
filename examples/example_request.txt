@@ -1,1 +1,15 @@
 
+Create a Geometry Dash 2.2091 layout.
+
+Difficulty: Insane Demon
+Gameplay style: Fast, sync-based and challenging.
+Length: Medium
+
+Requirements:
+- Use only standard blocks and allowed spike types.
+- Make the gameplay fair and possible.
+- Include varied timings and obstacle patterns.
+- Do not create decoration, colors, glow or decorative triggers.
+- Do not modify groups.
+- Output valid JSON only.
+
