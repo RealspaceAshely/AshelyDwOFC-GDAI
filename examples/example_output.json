@@ -1,1 +1,31 @@
 
+{
+  "objects": [
+    {
+      "type": "block_standard",
+      "x": 100,
+      "y": 0
+    },
+    {
+      "type": "spike_normal",
+      "x": 180,
+      "y": 0
+    },
+    {
+      "type": "spike_small",
+      "x": 260,
+      "y": 0
+    },
+    {
+      "type": "block_standard",
+      "x": 340,
+      "y": 60
+    },
+    {
+      "type": "spike_flat",
+      "x": 420,
+      "y": 0
+    }
+  ]
+}
+
